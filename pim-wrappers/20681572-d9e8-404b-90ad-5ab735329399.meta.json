@@ -1,0 +1,17 @@
+{
+  "iri": "http://dataspecer.com/packages/local-root/afad083e-3de6-4169-8403-24423e5c6e59/09b5fa8b-9606-43b5-bc65-f5b0df44618c",
+  "projectIri": "20681572-d9e8-404b-90ad-5ab735329399",
+  "types": [
+    "https://dataspecer.com/core/model-descriptor/pim-store-wrapper"
+  ],
+  "userMetadata": {
+    "documentBaseUrl": "https://www.w3.org/TR/dx-prof/rdf/prof.ttl",
+    "label": {
+      "en": "prof"
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}
